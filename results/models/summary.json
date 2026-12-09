@@ -1,0 +1,19 @@
+{
+  "winner": "Logistic Regression",
+  "test": {
+    "accuracy": 0.9649122807017544,
+    "sensitivity": 0.9285714285714286,
+    "specificity": 0.9861111111111112,
+    "precision": 0.975,
+    "f1": 0.9512195121951219,
+    "auc": 0.996031746031746
+  },
+  "confusion": {
+    "tn": 71,
+    "fp": 1,
+    "fn": 3,
+    "tp": 39
+  },
+  "python": "3.15.2",
+  "sklearn": "1.9.1"
+}
